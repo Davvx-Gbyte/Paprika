@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">Prism String</string>
+    <string name="media_listener_label">Prism String Media Reader</string>
+
+    <!-- Status Badges -->
+    <string name="status_audio_system">Screen Audio</string>
+    <string name="status_audio_mic">Mic Live</string>
+    <string name="status_audio_idle">Audio Off</string>
+    <string name="status_funnel_active">Funnel Active</string>
+    <string name="status_overlay_armed">Overlay Armed</string>
+
+    <!-- Canvas Hints & Actions -->
+    <string name="hint_interact">Shake or swipe the string</string>
+    <string name="hint_upside_down">Flip upside down to funnel into the camera dot</string>
+    <string name="action_burst">Shake</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_audio">Audio</string>
+    <string name="action_stop_audio">Stop</string>
+    <string name="action_controls">Controls</string>
+    <string name="action_drop_media">Drop album cover and artist letters</string>
+    <string name="action_close_sheet">Close controls</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_open_controls">Open sensor, audio, media, and overlay controls</string>
+    <string name="cd_toggle_audio">Toggle screen-share audio or microphone capture</string>
+    <string name="cd_trigger_burst">Pluck string and launch sprinkles from camera dot</string>
+    <string name="cd_clear_sprinkles">Clear all sprinkles and disarm overlay rush</string>
+    <string name="cd_album_thumb">Current song album artwork</string>
+    <string name="cd_prism_disc">Prism String decorative glass disc</string>
+    <string name="cd_funnel_icon">Camera dot funnel active</string>
+
+    <!-- Controls Sheet -->
+    <string name="sheet_title">Prism Controls</string>
+    <string name="sheet_subtitle">Wire up sound, active songs, and cross-app sprinkle rush.</string>
+
+    <string name="section_audio">Audio Reactor</string>
+    <string name="control_screen_audio_title">Screen-Share Audio</string>
+    <string name="control_screen_audio_desc">Captures device playback so music vibrates the string and bounces sprinkles.</string>
+    <string name="control_screen_audio_unsupported">Requires Android 10 or newer. Use microphone below.</string>
+    <string name="control_mic_audio_title">Microphone Fallback</string>
+    <string name="control_mic_audio_desc">Reacts to room sound and beats when screen-share audio is paused or declined.</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_active">Active</string>
+    <string name="btn_grant">Grant</string>
+    <string name="btn_enabled">On</string>
+    <string name="btn_open_settings">Settings</string>
+    <string name="btn_test_overlay">Rush Now</string>
+
+    <string name="section_media">Now Playing Sprinkles</string>
+    <string name="control_media_access_title">Media Notification Access</string>
+    <string name="control_media_access_desc">Reads the active song to drop a big album cover sprinkle and each letter of the artist name.</string>
+    <string name="control_post_notif_title">Notifications</string>
+    <string name="control_post_notif_desc">Keeps audio capture and overlay controls visible with a quick clear button.</string>
+    <string name="media_waiting_title">Listening for playback</string>
+    <string name="media_waiting_desc">Play a song in any music app to burst its cover art and artist letters out of the camera dot.</string>
+    <string name="media_locked_title">Connect your music notifications</string>
+    <string name="media_locked_desc">Allow notification access so album art becomes a large interactive sprinkle.</string>
+
+    <string name="section_overlay">Cross-App Overlay Rush</string>
+    <string name="control_overlay_perm_title">Display Over Other Apps</string>
+    <string name="control_overlay_perm_desc">If you leave without tapping Clear, sprinkles rush out of the camera dot over your next app. Swipe them away anytime.</string>
+    <string name="control_overlay_rush_title">Rush on App Exit</string>
+    <string name="control_overlay_rush_desc">Automatically spill uncleared sprinkles into the overlay when leaving Prism String.</string>
+
+    <string name="section_feel">Feel &amp; Physics</string>
+    <string name="control_haptics_title">Haptic Feedback</string>
+    <string name="control_haptics_desc">Crisp ticks on camera-dot bursts, elastic string plucks, funnel drains, and swipes.</string>
+    <string name="control_sensors_label">Motion Sensors</string>
+    <string name="sensors_status_active">Gyroscope &amp; gravity live</string>
+    <string name="sensors_status_partial">Gravity accelerometer live</string>
+    <string name="sensors_status_unavailable">Touch &amp; swipe physics active</string>
+
+    <!-- Feedback Snackbars / Toasts -->
+    <string name="msg_mic_fallback_started">Screen share skipped — switched to microphone</string>
+    <string name="msg_mic_permission_needed">Microphone permission is needed to react to audio</string>
+    <string name="msg_overlay_permission_needed">Allow Display Over Other Apps to launch the overlay rush</string>
+    <string name="msg_overlay_needs_sprinkles">Shake or tap the burst button first to load sprinkles</string>
+    <string name="msg_audio_capture_failed">Could not start audio capture — switched off</string>
+    <string name="msg_media_retriggered">Dropped album cover &amp; artist letters</string>
+
+    <!-- Foreground Service Notifications -->
+    <string name="notif_channel_audio_name">Audio Reactivity</string>
+    <string name="notif_channel_audio_desc">Active while Prism String reacts to playback or microphone audio.</string>
+    <string name="notif_audio_title_system">Listening to device audio</string>
+    <string name="notif_audio_title_mic">Listening via microphone</string>
+    <string name="notif_audio_body">Vibrating your string and bouncing sprinkles to the beat.</string>
+
+    <string name="notif_channel_overlay_name">Sprinkle Overlay</string>
+    <string name="notif_channel_overlay_desc">Active while uncleared sprinkles appear over other apps.</string>
+    <string name="notif_overlay_title">Sprinkles are on screen</string>
+    <string name="notif_overlay_body">Swipe across sprinkles to clear them, or tap Clear below.</string>
+    <string name="notif_action_clear_overlay">Clear sprinkles</string>
+    <string name="notif_action_stop_audio">Stop audio</string>
+
+    <!-- Overlay View -->
+    <string name="overlay_clear_pill">Clear sprinkles</string>
+</resources>

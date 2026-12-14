@@ -1,0 +1,6 @@
+{
+  "name": "Prism String",
+  "description": "Interactive iridescent string and sprinkle physics canvas driven by gyroscope, shake, screen-share audio or microphone fallback, active media album covers and artist letters, camera-dot emitter and upside-down funnel, and tap-to-clear overlay rush.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
